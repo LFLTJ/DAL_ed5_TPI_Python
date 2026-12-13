@@ -1,2 +1,2 @@
-# dalatam_ed5_TPI_Python
+# Proyecto Python - Data Academy
 Insumos para Proyecto final de Data Academy Latam - Python
